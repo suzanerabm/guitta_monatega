@@ -74,13 +74,14 @@ export function subsystemGlyph(title: string): string {
   // --- Shared across worlds ---
   if (key.includes('cultur')) return '⊶⊙⊷';                              // Cultura
   if (key.includes('flora') || key.includes('fauna')) return '•⊹•';      // Flora & Fauna
-  // Inhabitants — "Bunniets", "Habitantes", "Castas", "ElePHPants", "Basiks"
+  // Inhabitants — "Bunniets", "Habitantes", "Castas", "Elerüns", "Basiks"
   if (
     key.includes('habitantes') ||
     key.includes('bunniets') ||
     key.includes('inhabitants') ||
     key.includes('basiks') ||
     key.includes('elephpants') ||
+    key.includes('elerün') ||
     key.includes('castas')
   ) return '⊙•⊙';
   if (key.includes('geograf') || key.includes('geography')) return '⊹—⊙'; // Geografia

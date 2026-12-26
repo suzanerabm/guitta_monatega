@@ -65,8 +65,8 @@
   {
     "image": "/imgs/kammara/z1/_scenes/NEW_VILLA.jpg",
     "label": {
-      "pt": "Modbus: modelo aberto",
-      "en": "modbus open model"
+      "pt": "Modaren: modelo aberto",
+      "en": "Modaren open model"
     },
     "appId": "z1-scene-modbus-modelo-aberto",
     "relations": [
@@ -123,8 +123,8 @@
   {
     "image": "/imgs/kammara/z1/_scenes/modbus_lotado.jpg",
     "label": {
-      "pt": "Modbus lotado",
-      "en": "crowded modbus"
+      "pt": "Modaren lotado",
+      "en": "crowded Modaren"
     },
     "appId": "z1-scene-modbus-lotado",
     "relations": [

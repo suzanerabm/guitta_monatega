@@ -18,7 +18,7 @@ export interface KammaraCharacterAttribute {
 export interface KammaraCharacterCardProps {
   /** Character's full name. */
   name: string;
-  /** Species / race (e.g. "Shal'ún", "Bunniets", "ElePHPants"). */
+  /** Species / race (e.g. "Shal'ún", "Bunniets", "Elerüns"). */
   species: string;
   /** Short bio — 2-3 sentences that fit the card. */
   bio: string;

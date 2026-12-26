@@ -8,8 +8,8 @@
     "visible": true,
     "appVisible": true,
     "species": {
-      "pt": "ElePHPant",
-      "en": "ElePHPant"
+      "pt": "Elerün",
+      "en": "Elerün"
     },
     "bio": {
       "pt": "Cuida das pontes que conectam as vilas dos Fjorks: organiza reparos, coordena o grupo, garante que ninguém fique isolado. Sente medo o tempo todo, e mesmo assim fica.",
@@ -75,12 +75,12 @@
     "visible": true,
     "appVisible": true,
     "species": {
-      "pt": "ElePHPant",
-      "en": "ElePHPant"
+      "pt": "Elerün",
+      "en": "Elerün"
     },
     "bio": {
-      "pt": "Calmo, acessível, genuinamente gentil. Maelik é o elePHPant que cuida sem pedir nada: ajuda quem precisa, mantém rotinas, circula entre vilas como quem nasceu pra isso. Seu nome significa \"aquele que continua\", e é exatamente o que ele faz.",
-      "en": "Calm, approachable, genuinely kind. Maelik is the ElePHPant who cares without asking anything in return: helps those who need, keeps routines, moves between villages as if born for it. His name means \"the one who continues\", and that's exactly what he does."
+      "pt": "Calmo, acessível, genuinamente gentil. Maelik é o Elerün que cuida sem pedir nada: ajuda quem precisa, mantém rotinas, circula entre vilas como quem nasceu pra isso. Seu nome significa \"aquele que continua\", e é exatamente o que ele faz.",
+      "en": "Calm, approachable, genuinely kind. Maelik is the Elerün who cares without asking anything in return: helps those who need, keeps routines, moves between villages as if born for it. His name means \"the one who continues\", and that's exactly what he does."
     },
     "image": "/imgs/kammara/orfv/2maelik.png",
     "backImage": "",
@@ -127,8 +127,8 @@
     "visible": false,
     "appVisible": false,
     "species": {
-      "pt": "ElePHPant",
-      "en": "ElePHPant"
+      "pt": "Elerün",
+      "en": "Elerün"
     },
     "bio": {
       "pt": "Nylpha é menor que Orvian, mas mais inquieta. Seus olhos observam tudo: escuros, atentos, levemente fundos. Desde jovem, Nylpha percebia mudanças no planeta antes de qualquer sinal físico.",
@@ -179,8 +179,8 @@
     "visible": false,
     "appVisible": false,
     "species": {
-      "pt": "ElePHPant",
-      "en": "ElePHPant"
+      "pt": "Elerün",
+      "en": "Elerün"
     },
     "bio": {
       "pt": "Vê tudo, avalia tudo, calcula riscos, mas não cruza. Os outros a chamam de cautelosa. Ela se chama de responsável.",
@@ -231,8 +231,8 @@
     "visible": false,
     "appVisible": false,
     "species": {
-      "pt": "ElePHPant",
-      "en": "ElePHPant"
+      "pt": "Elerün",
+      "en": "Elerün"
     },
     "bio": {
       "pt": "Kallott age quando os outros hesitam. Dispara jatos de água com a tromba, bloqueia passagens, contém ameaças. Tem reação rápida e resistência física acima da média.",
@@ -283,12 +283,12 @@
     "visible": false,
     "appVisible": false,
     "species": {
-      "pt": "ElePHPant",
-      "en": "ElePHPant"
+      "pt": "Elerün",
+      "en": "Elerün"
     },
     "bio": {
-      "pt": "Quando era jovem, o irmão de Torwen ficou paralisado de medo no meio de uma ponte durante uma instabilidade. Ninguém ficou com ele. Quando tudo passou, o irmão estava lá, mas algo nele tinha mudado. Desde esse dia, Torwen é o elePHPant que sempre está cuidando de todos.",
-      "en": "When he was young, Torwen's brother froze with fear in the middle of a bridge during an instability. No one stayed with him. When it was all over, his brother was there, but something in him had changed. Since that day, Torwen is the ElePHPant who is always taking care of everyone."
+      "pt": "Quando era jovem, o irmão de Torwen ficou paralisado de medo no meio de uma ponte durante uma instabilidade. Ninguém ficou com ele. Quando tudo passou, o irmão estava lá, mas algo nele tinha mudado. Desde esse dia, Torwen é o Elerün que sempre está cuidando de todos.",
+      "en": "When he was young, Torwen's brother froze with fear in the middle of a bridge during an instability. No one stayed with him. When it was all over, his brother was there, but something in him had changed. Since that day, Torwen is the Elerün who is always taking care of everyone."
     },
     "image": "/imgs/kammara/orfv/Torwen.png",
     "backImage": "",
@@ -507,8 +507,8 @@
       "en": "Aliventi"
     },
     "bio": {
-      "pt": "Pequeno como uma libélula, o Aurin vive no alto dos Fjorks, pertinho das vilas dos elePHPants, e é dali que cruza o vento entre as ilhas carregando recados e sementes de um lado ao outro.",
-      "en": "Small as a dragonfly, the Aurin lives high in the Fjorks, close to the elePHPant villages, and from there it crosses the wind between the islands carrying messages and seeds from one side to the other."
+      "pt": "Pequeno como uma libélula, o Aurin vive no alto dos Fjorks, pertinho das vilas dos Elerüns, e é dali que cruza o vento entre as ilhas carregando recados e sementes de um lado ao outro.",
+      "en": "Small as a dragonfly, the Aurin lives high in the Fjorks, close to the Elerün villages, and from there it crosses the wind between the islands carrying messages and seeds from one side to the other."
     },
     "image": "/imgs/kammara/orfv/Aurin_rosa.png",
     "backImage": "/imgs/kammara/orfv/Aurin_costas_rosa.png",
