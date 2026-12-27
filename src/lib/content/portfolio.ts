@@ -60,7 +60,10 @@ const COPY = {
     amazonLabel: 'Ver na Amazon',
     appHeading: 'Aplicativo',
     appText: 'Kammara no celular, na App Store e no Google Play.',
+    byline: 'Por Guitta Monatega',
     authorCategory: 'A autora',
+    studioLabel: 'Visite o site do Guitta Monatega Studio',
+    studioUrl: '/pt',
     authorBio: 'Guitta Monatega é engenheira de mundos, escritora, ilustradora e cientista da computação. Desenha desde pequena e, ao longo dos anos, viu seus personagens ganharem nome, memória e mundos próprios. Desse encontro entre arte e tecnologia nasceu Kammara, um universo em que invenções da humanidade seguiram seu caminho e se tornaram mundos. É autora de Kammara: Saga ORF-V, volume 1.',
   },
   en: {
@@ -96,7 +99,10 @@ const COPY = {
     amazonLabel: 'See it on Amazon',
     appHeading: 'App',
     appText: 'Kammara on your phone, on the App Store and Google Play.',
+    byline: 'By Guitta Monatega',
     authorCategory: 'The author',
+    studioLabel: 'Visit the Guitta Monatega Studio website',
+    studioUrl: '/en',
     authorBio: "Guitta Monatega is a World Systems Engineer, writer, illustrator and computer scientist. She has been drawing since childhood and, over the years, watched her characters gain names, memories and worlds of their own. From this meeting of art and technology came Kammara, a universe where humanity's inventions followed their own path and became worlds. She is the author of Kammara: The ORF-V Saga, Volume 1.",
   },
 } satisfies Record<Locale, Record<string, string | string[]>>;

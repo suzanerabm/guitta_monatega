@@ -99,9 +99,12 @@ export function PortfolioClient({
         />
         <Box position="relative" width="100%" px={{ base: '25px', md: '2rem', xl: '3rem' }} pt="5xl" pb="xl">
           <Text textStyle="label" color="textOverlayBright" m={0} mb="sm">{copy.heroText}</Text>
-          <Heading as="h1" textStyle="heading" fontSize="h1" lineHeight={1} letterSpacing="heroTitle" color="white" m={0} mb="base">
+          <Heading as="h1" textStyle="heading" fontSize="h1" lineHeight={1} letterSpacing="heroTitle" color="white" m={0} mb="sm">
             {copy.heading}
           </Heading>
+          <Text fontSize={{ base: 'lg', md: 'section' }} fontWeight="semibold" color="white" m={0} mb="base">
+            {copy.byline}
+          </Text>
           <Box fontSize={{ base: 'lg', md: 'section' }} lineHeight={1.6} color="textOverlayBright" maxW="44rem">
             {copy.logline.map((line) => <Text key={line} m={0} mb="sm">{line}</Text>)}
           </Box>
@@ -256,6 +259,18 @@ export function PortfolioClient({
         <Title name="Guitta Monatega" category={copy.authorCategory}>
           <Text as="span" display="block" fontWeight="semibold" mb="sm">{authorRole}</Text>
           {copy.authorBio}
+          <Link
+            href={copy.studioUrl}
+            display="block"
+            width="fit-content"
+            mt="base"
+            color="inherit"
+            fontWeight="semibold"
+            textDecoration="underline"
+            textUnderlineOffset="4px"
+          >
+            {copy.studioLabel}
+          </Link>
         </Title>
       </CreatureSection>
     </>
