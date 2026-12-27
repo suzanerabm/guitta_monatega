@@ -39,6 +39,8 @@ const cspDirectives = [
 	`img-src 'self' data: blob: https://www.googletagmanager.com https://*.google-analytics.com https://www.clarity.ms https://*.clarity.ms https://c.bing.com${mediaSrc}`,
 	`media-src 'self' data: blob:${mediaSrc}`,
 	"connect-src 'self' https://va.vercel-scripts.com https://vitals.vercel-insights.com https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://*.google.com https://www.clarity.ms https://*.clarity.ms https://c.bing.com",
+	// Player do YouTube (sem cookies) da página de portfólio.
+	"frame-src 'self' https://www.youtube-nocookie.com",
 	"frame-ancestors 'none'",
 	"base-uri 'self'",
 	"form-action 'self'",
@@ -73,6 +75,11 @@ const nextConfig: NextConfig = {
 			{
 				source: "/:path*",
 				headers: securityHeaders,
+			},
+			{
+				// PDFs entregues só por link: fora dos buscadores.
+				source: "/docs/:path*",
+				headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
 			},
 			{
 				// CORS da API pública.

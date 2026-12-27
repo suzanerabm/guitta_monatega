@@ -40,6 +40,26 @@ describe('KammaraPlanetCard', () => {
     expect(onSelect).toHaveBeenCalledWith('lunnp1');
   });
 
+  it('shows a button in place of the badges when it has an action label', () => {
+    const onSelect = vi.fn();
+    renderWithChakra(
+      <KammaraPlanetCard
+        id="lunnp1"
+        name="LUNN'P1"
+        summary="O planeta onde tudo flui."
+        crestGlyph="⊙—⊹—⊙"
+        color="currentColor"
+        darkColor="currentColor"
+        badges={badges}
+        actionLabel="Assista ao trailer"
+        onSelect={onSelect}
+      />,
+    );
+    fireEvent.click(screen.getByRole('button', { name: "LUNN'P1: Assista ao trailer" }));
+    expect(onSelect).toHaveBeenCalledWith('lunnp1');
+    expect(screen.queryByText("Shal'ún")).toBeNull();
+  });
+
   it('uses the planet drop poster in the compact variant', () => {
     const { container } = renderWithChakra(
       <KammaraPlanetCard

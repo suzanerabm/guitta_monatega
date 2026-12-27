@@ -27,6 +27,8 @@ export interface KammaraCardProps {
   name: string;
   /** Whether to display the large name in the card header. */
   showName?: boolean;
+  /** `false` tira o cabeçalho inteiro (ornamento, categoria e nome). Padrão: true. */
+  showHeader?: boolean;
   category: string;
   /** Archetype / function in the Kammara cosmos (e.g. "Imunidade", "Diálogo-Código"). Shown as a secondary tag next to the category. */
   role?: string;
@@ -49,6 +51,7 @@ export interface KammaraCardProps {
 export function KammaraCard({
   name,
   showName = true,
+  showHeader = true,
   category,
   role,
   subtitle,
@@ -131,6 +134,8 @@ export function KammaraCard({
 
         <Flex position="relative" direction="column" width="100%" height="100%">
           {/* ── Title banner ────────────────────── */}
+          {showHeader && (
+          <>
           <Box
             position="relative"
             flexShrink={0}
@@ -267,6 +272,8 @@ export function KammaraCard({
 
           {/* Divider */}
           <Box height="1px" flexShrink={0} css={{ background: `${color}60` }} />
+          </>
+          )}
 
           {/* ── Body content (full width) ── */}
           <Flex direction="column" flex={1} minW={0} minH={0}>
@@ -313,7 +320,7 @@ export function KammaraCard({
             flex={1}
             minH={0}
             overflowY="auto"
-            padding="0.8rem 1.8rem 1.2rem"
+            padding={showHeader ? '0.8rem 1.8rem 1.2rem' : '1.8rem'}
             textAlign="left"
             css={{
               fontFamily: 'var(--chakra-fonts-body)',

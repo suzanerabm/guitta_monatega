@@ -3,7 +3,7 @@ import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server
 import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
 import { Header } from '@/components/Header';
-import { Footer } from '@/components/Footer';
+import { Footer, FooterVisibility } from '@/components/Footer';
 import { ModalProvider, Modal, ModalKammara } from '@/components/Modal';
 import { ChromeTintProvider } from '@/components/ChromeTint';
 import { AutoBreadcrumb } from '@/components/Breadcrumb';
@@ -106,19 +106,21 @@ export default async function LocaleLayout({
             <Header homePath={homePath} />
             <AutoBreadcrumb />
             <main>{children}</main>
-            <Footer
-              followLabel={t('footerFollow')}
-              socialProfiles={socialProfiles}
-              aboutPath={aboutPath}
-              aboutLabel={t('footerAbout')}
-              licensingPath={licensingPath}
-              licensingLabel={t('footerLicensing')}
-              privacyPath={privacyPath}
-              privacyLabel={t('footerPrivacy')}
-              cookieSettingsLabel={cookieT('settingsLabel')}
-              copyright={t('footerCopyright')}
-              version={version}
-            />
+            <FooterVisibility>
+              <Footer
+                followLabel={t('footerFollow')}
+                socialProfiles={socialProfiles}
+                aboutPath={aboutPath}
+                aboutLabel={t('footerAbout')}
+                licensingPath={licensingPath}
+                licensingLabel={t('footerLicensing')}
+                privacyPath={privacyPath}
+                privacyLabel={t('footerPrivacy')}
+                cookieSettingsLabel={cookieT('settingsLabel')}
+                copyright={t('footerCopyright')}
+                version={version}
+              />
+            </FooterVisibility>
             <Modal />
             <ModalKammara />
             <CookieConsent

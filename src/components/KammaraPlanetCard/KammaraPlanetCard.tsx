@@ -1,5 +1,6 @@
 'use client';
 import { Box, Flex, Grid, Heading, Text, chakra } from '@chakra-ui/react';
+import { Play } from 'lucide-react';
 import { GlyphPlanet } from '@/components/GlyphPlanet';
 import { LazyVideo } from '@/components/LazyVideo';
 import { KammaraStatBadge } from '@/components/KammaraStatBadge';
@@ -28,6 +29,11 @@ export interface KammaraPlanetCardProps {
   darkColor: string;
   /** Up to ~4 fact badges (label + value) shown on the right. */
   badges?: PlanetBadge[];
+  /**
+   * Shows this button on the right, in place of the fact badges. The whole
+   * card stays the click target (`onSelect`).
+   */
+  actionLabel?: string;
   /** Category label above the name. Defaults to "Planeta". */
   category?: string;
   /** Clicking the card opens this world (the page wires it to the filter). */
@@ -64,6 +70,7 @@ export function KammaraPlanetCard({
   darkColor,
   badges = [],
   category = 'Planeta',
+  actionLabel,
   onSelect,
   variant = 'default',
   dropVideo,
@@ -227,7 +234,8 @@ export function KammaraPlanetCard({
     <chakra.button
       type="button"
       onClick={onSelect ? () => onSelect(id) : undefined}
-      aria-label={`Abrir ${name}`}
+      className="group"
+      aria-label={actionLabel ? `${name}: ${actionLabel}` : `Abrir ${name}`}
       data-testid={testId ?? 'kammara-planet-card'}
       position="relative"
       display="block"
@@ -388,7 +396,49 @@ export function KammaraPlanetCard({
         {/* ── Right: fact badges ──
             Mobile: normal flow, stacked below the text. md+: absolute right,
             vertically centered (the cinematic layout). */}
-        {badges.length > 0 && (
+        {actionLabel && (
+          <Flex
+            position={{ base: 'relative', md: 'absolute' }}
+            top={{ md: '50%' }}
+            right={{ md: '2.5rem' }}
+            transform={{ md: 'translateY(-50%)' }}
+            padding={{ base: '1.8rem 1.4rem 3.6rem', md: 0 }}
+            zIndex={3}
+          >
+            {/* Same double-outline pill as the store buttons in KammaraAppBanner. */}
+            <Flex
+              align="center"
+              gap="md"
+              padding="0.55rem 1.5rem 0.55rem 0.55rem"
+              borderRadius="full"
+              color="textOverlayBright"
+              css={{
+                border: `1px solid ${color}`,
+                outline: `1px solid ${color}60`,
+                outlineOffset: '4px',
+                background: `${darkColor}d9`,
+                boxShadow: `0 8px 28px ${darkColor}, 0 0 24px ${color}40`,
+                transition: 'box-shadow 0.3s ease',
+              }}
+              _groupHover={{ boxShadow: `0 8px 28px ${darkColor}, 0 0 40px ${color}b3` }}
+            >
+              <Flex
+                align="center"
+                justify="center"
+                boxSize="44px"
+                flexShrink={0}
+                borderRadius="full"
+                css={{ background: color, color: darkColor, boxShadow: `0 0 18px ${color}80` }}
+              >
+                <Play size={18} fill="currentColor" aria-hidden="true" style={{ marginLeft: '2px' }} />
+              </Flex>
+              <Text textStyle="heading" fontSize="base" letterSpacing="normal" textTransform="uppercase" whiteSpace="nowrap" m={0}>
+                {actionLabel}
+              </Text>
+            </Flex>
+          </Flex>
+        )}
+        {!actionLabel && badges.length > 0 && (
           <Grid
             position={{ base: 'relative', md: 'absolute' }}
             top={{ md: '50%' }}

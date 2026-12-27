@@ -23,6 +23,8 @@ export interface KammaraPlanetTitleProps {
   /** Max width of the description column. Default '640px'. The Kammara intro
    *  passes a wider value so its longer text breathes more. */
   descriptionMaxWidth?: string;
+  /** Tamanho do nome (token do theme). Padrão: 'h1'. */
+  nameSize?: 'h1' | 'h2';
   'data-testid'?: string;
 }
 
@@ -46,6 +48,7 @@ export function KammaraPlanetTitle({
   role,
   declarer = 'planet',
   descriptionMaxWidth = '640px',
+  nameSize = 'h1',
   'data-testid': testId,
 }: KammaraPlanetTitleProps) {
   const p = palettes[palette];
@@ -226,7 +229,7 @@ export function KammaraPlanetTitle({
             <Heading
               as="h2"
               textStyle="heading"
-              fontSize="h1"
+              fontSize={nameSize}
               lineHeight={1}
               color={color}
               letterSpacing="heroTitle"

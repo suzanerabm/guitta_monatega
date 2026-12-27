@@ -29,6 +29,7 @@ export function AutoBreadcrumb() {
     kammara: { pt: 'Kammara', en: 'Kammara' },
     art: { pt: 'Arte', en: 'Art' },
     books: { pt: 'Livros', en: 'Books' },
+    'portfolio-kammara': { pt: 'Portfólio', en: 'Portfolio' },
   };
 
   const label =
@@ -49,7 +50,7 @@ export function AutoBreadcrumb() {
       items={[{ label }]}
       homePath={homePath}
       backLabel={backLabel}
-      useGlyphs={rootSegment === 'kammara'}
+      useGlyphs={rootSegment === 'kammara' || rootSegment === 'portfolio-kammara'}
     />
   );
 }
