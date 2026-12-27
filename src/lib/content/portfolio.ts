@@ -105,17 +105,21 @@ const COPY = {
   },
 } satisfies Record<Locale, Record<string, string | string[]>>;
 
-/** Começo do enredo aprovado pela autora. */
+/** Texto da autora na descrição do teaser no YouTube. */
 const TEASER_SUMMARY: Record<Locale, string[]> = {
   pt: [
-    'Em ORF-V vivem os Elerüns, um povo de gigantes gentis, em vilas ligadas por pontes suspensas. Orvian é o guardião das pontes.',
-    'No fim de um dia de trabalho, ele encontra Tomu parado sobre uma delas, de olhos abertos, sem responder. Logo, vilas inteiras estão assim.',
-    "De LUNN'P1, o planeta das águas, chegam Erú'Rin e Lúm'Esha para ajudar.",
+    "Em LUNN'P1, o planeta das águas vivas, os Shal'ún seguem sua rotina. A colheita, as risadas, a luz refletida nas águas ao final do dia.",
+    'No planeta de pedra ORF-V, os Elerüns preparam sua refeição comunitária, como em qualquer outro dia. Tudo está como deveria estar. Até que Orvian, o guardião, percebe algo fora do lugar. Algo difícil de descrever. Algo no ar.',
+    "Ele ativa o protocolo e, do outro lado do universo, LUNN'P1 ouve o chamado.",
+    'O que estará acontecendo?',
+    'Venha investigar o que está causando essa perturbação em ORF-V.',
   ],
   en: [
-    'ORF-V is home to the Elerüns, a people of gentle giants who live in villages joined by suspended bridges. Orvian is the guardian of the bridges.',
-    'At the end of a working day, he finds Tomu standing still on one of them, eyes open, not responding. Soon, entire villages are the same.',
-    "From LUNN'P1, the planet of water, Erú'Rin and Lúm'Esha come to help.",
+    "On LUNN'P1, the planet of living water, the Shal'ún go about their daily lives. The harvest, the laughter, the light reflected on the water at the end of the day.",
+    'On the stone planet ORF-V, the Elerüns prepare their communal meal, just like any other day. Everything is as it should be. Until Orvian, the guardian, notices something out of place. Something difficult to describe. Something in the air.',
+    "He activates the protocol, and on the other side of the universe, LUNN'P1 hears the call.",
+    'What could be happening?',
+    "Come investigate what's causing the disturbance on ORF-V.",
   ],
 };
 
