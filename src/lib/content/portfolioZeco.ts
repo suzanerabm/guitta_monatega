@@ -174,7 +174,7 @@ export function getZecoPortfolioPage(locale: Locale): ZecoPortfolioPage {
       cover: book?.cover ?? '',
       blurb: BACK_COVER[locale],
       amazonUrl: book?.buy?.url ?? null,
-      pdfUrl: '/docs/rio2c-zeco-livro-completo.pdf',
+      pdfUrl: '/docs/rio2c-zeco-obra-completa.pdf',
     },
     seasons: SEASONS.map(({ id, name, verses }) => ({
       id,
