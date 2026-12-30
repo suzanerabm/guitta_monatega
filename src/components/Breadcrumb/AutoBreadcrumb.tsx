@@ -30,6 +30,7 @@ export function AutoBreadcrumb() {
     art: { pt: 'Arte', en: 'Art' },
     books: { pt: 'Livros', en: 'Books' },
     'portfolio-kammara': { pt: 'Portfólio', en: 'Portfolio' },
+    'portfolio-zeco': { pt: 'Portfólio', en: 'Portfolio' },
   };
 
   const label =

@@ -14,7 +14,7 @@ describe('FooterVisibility', () => {
     expect(screen.getByText('rodapé')).toBeInTheDocument();
   });
 
-  it.each(['/pt/portfolio-kammara', '/en/portfolio-kammara'])('esconde o rodapé em %s', (value) => {
+  it.each(['/pt/portfolio-kammara', '/en/portfolio-kammara', '/pt/portfolio-zeco', '/en/portfolio-zeco'])('esconde o rodapé em %s', (value) => {
     path.value = value;
     render(<FooterVisibility>rodapé</FooterVisibility>);
     expect(screen.queryByText('rodapé')).not.toBeInTheDocument();

@@ -63,6 +63,8 @@ export interface Palette {
     panelBg?: string;
     /** Fundo do painel longo de história abaixo do card principal. */
     storyPanelBg?: string;
+    /** Faixas que se alternam entre as seções de uma página (laranja e amarelo). */
+    sectionBands?: { orange: string; yellow: string };
     /** Cor do overlay inferior do card principal. Default: `dark`. */
     cardOverlay?: string;
     /** Cor da legenda e da borda dos cards do CharacterStrip.
@@ -129,6 +131,7 @@ export const palettes: Record<PaletteName, Palette> = {
       // panelBg: 'rgba(255,255,255,0.12)',
       stripColor: '#fece95',
       borderColor: '#fece95',
+      sectionBands: { orange: '#f9a052', yellow: '#ffd767' },
     },
   },
   taylo: {
