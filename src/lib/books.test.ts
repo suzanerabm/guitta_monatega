@@ -10,7 +10,7 @@ describe('book catalog', () => {
   it('returns localized catalog content and current sales links', () => {
     const book = getCatalogBook('zeco-estacoes', 'pt');
     expect(book?.title).toContain('Zeco nas Estações');
-    expect(book?.editions[0].url).toBe('https://a.co/d/0fxxQVRy');
+    expect(book?.editions[0].url).toBe('https://loja.guittamonategastudio.com/produtos/zeco-nas-estacoes-e-seus-amigos-ptbr/');
   });
 
   it('returns the Brazilian Zeco edition with its local price and specifications', () => {
@@ -99,25 +99,22 @@ describe('book catalog', () => {
     const book = getCatalogBook('saga-orf-v-volume-1', 'pt');
 
     expect(book?.editions.map((edition) => edition.format)).toEqual([
-      'ebook',
       'paperback',
       'hardcover',
       'paperback',
     ]);
     expect(book?.editions.map((edition) => edition.price?.amount)).toEqual([
-      29.90,
       99.90,
       139.90,
       99,
     ]);
     expect(book?.editions.map((edition) => edition.facts?.pageCount)).toEqual([
-      151,
       144,
       144,
       134,
     ]);
-    expect(book?.editions[2].facts?.dimensions).toBe('15,85 × 1,35 × 23,47 cm');
-    expect(book?.editions[3].facts?.dimensions).toBe('16 × 23 cm');
+    expect(book?.editions[1].facts?.dimensions).toBe('15,85 × 1,35 × 23,47 cm');
+    expect(book?.editions[2].facts?.dimensions).toBe('16 × 23 cm');
   });
 
   it('returns the confirmed Mundos Imaginários paperback details', () => {
