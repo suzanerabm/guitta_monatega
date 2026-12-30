@@ -74,6 +74,7 @@ export function PortfolioClient({
   teaserSummary,
   planets,
   amazonUrl,
+  pdfUrl,
   appBanner,
   authorRole,
 }: PortfolioPage) {
@@ -180,7 +181,19 @@ export function PortfolioClient({
                 >
                   {copy.amazonLabel}
                 </Link>
+                <Link
+                  href={pdfUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  color="inherit"
+                  fontWeight="semibold"
+                  textDecoration="underline"
+                  textUnderlineOffset="4px"
+                >
+                  {copy.pdfLabel}
+                </Link>
               </Flex>
+              <Text fontSize="sm" mt="base" mb={0}>{copy.pdfNote}</Text>
             </Panel>
           </Flex>
         </Block>
