@@ -23,8 +23,8 @@ export const ReadableBook: Story = {
     book: {
       id: 'kammara-saga-orf-v',
       image: kammaraCover,
-      alt: 'Saga em ORF-V',
-      label: 'Saga em ORF-V',
+      alt: 'Saga ORF-V, volume 1',
+      label: 'Saga ORF-V, volume 1',
       soon: false,
     },
   },
@@ -51,8 +51,8 @@ export const SoonBook: Story = {
     book: {
       id: 'kammara-saga-orf-v',
       image: kammaraCover,
-      alt: 'Saga em ORF-V',
-      label: 'Saga em ORF-V',
+      alt: 'Saga ORF-V, volume 1',
+      label: 'Saga ORF-V, volume 1',
       soon: true,
     },
   },
@@ -64,8 +64,8 @@ export const NoCover: Story = {
     textColor: '#f5f0ff',
     book: {
       id: 'kammara-saga-orf-v',
-      alt: 'Saga em ORF-V',
-      label: 'Saga em ORF-V',
+      alt: 'Saga ORF-V, volume 1',
+      label: 'Saga ORF-V, volume 1',
       soon: true,
     },
   },

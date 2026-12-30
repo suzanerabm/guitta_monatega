@@ -22,7 +22,7 @@ export const FewBooks: Story = {
     viewAllLabel: 'Ver todos',
     books: [
       {
-        book: { id: 'b1', image: kammaraCover, alt: 'Saga em ORF-V', label: 'Saga em ORF-V' },
+        book: { id: 'b1', image: kammaraCover, alt: 'Saga ORF-V, volume 1', label: 'Saga ORF-V, volume 1' },
         borderColor: '#a78bfa',
         textColor: '#f5f0ff',
       },

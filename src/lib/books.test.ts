@@ -114,7 +114,7 @@ describe('book catalog', () => {
       151,
       144,
       144,
-      144,
+      134,
     ]);
     expect(book?.editions[2].facts?.dimensions).toBe('15,85 × 1,35 × 23,47 cm');
     expect(book?.editions[3].facts?.dimensions).toBe('16 × 23 cm');

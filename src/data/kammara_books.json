@@ -54,10 +54,10 @@
       },
       "contextTitle": { "pt": "Explore o universo Kammara" },
       "editions": [
-        { "id": "ebook-kindle", "format": "ebook", "label": "Livro digital", "purchaseChannel": "amazon", "price": { "amount": 29.90, "currency": "BRL" }, "facts": { "readingAge": "9–99 anos", "pageCount": 151, "language": "Português", "publicationDate": "23 de setembro de 2026" } },
-        { "id": "paperback-kdp", "format": "paperback", "label": "Capa comum — 15,24 × 22,86 cm", "purchaseChannel": "amazon", "price": { "amount": 99.90, "currency": "BRL" }, "facts": { "readingAge": "9–99 anos", "pageCount": 144, "language": "Português", "dimensions": "15,24 × 0,86 × 22,86 cm", "publicationDate": "23 de setembro de 2026" } },
-        { "id": "hardcover-kdp", "format": "hardcover", "label": "Edição especial com capa dura", "purchaseChannel": "amazon", "price": { "amount": 139.90, "currency": "BRL" }, "facts": { "readingAge": "9–99 anos", "pageCount": 144, "language": "Português", "dimensions": "15,85 × 1,35 × 23,47 cm", "publicationDate": "23 de setembro de 2026" } },
-        { "id": "paperback-monte-seu-livro", "format": "paperback", "label": "Capa comum — 16 × 23 cm", "purchaseChannel": "store", "buyUrl": "https://loja.guittamonategastudio.com/produtos/saga-em-orf-v-ptbr/", "buyLabel": "Loja oficial Guitta Monatega Studio", "price": { "amount": 99.00, "currency": "BRL" }, "promotion": { "name": "Preço promocional na loja", "originalPrice": { "amount": 120.00, "currency": "BRL" } }, "facts": { "readingAge": "9–99 anos", "pageCount": 144, "language": "Português", "dimensions": "16 × 23 cm", "publicationDate": "23 de setembro de 2026" } }
+        { "id": "ebook-kindle", "format": "ebook", "label": "Livro digital", "purchaseChannel": "amazon", "price": { "amount": 29.90, "currency": "BRL" }, "facts": { "readingAge": "9–14 anos", "pageCount": 151, "language": "Português", "publicationDate": "23 de setembro de 2026" } },
+        { "id": "paperback-kdp", "format": "paperback", "label": "Capa comum — 15,24 × 22,86 cm", "purchaseChannel": "amazon", "price": { "amount": 99.90, "currency": "BRL" }, "facts": { "readingAge": "9–14 anos", "pageCount": 144, "language": "Português", "dimensions": "15,24 × 0,86 × 22,86 cm", "publicationDate": "23 de setembro de 2026" } },
+        { "id": "hardcover-kdp", "format": "hardcover", "label": "Edição especial com capa dura", "purchaseChannel": "amazon", "price": { "amount": 139.90, "currency": "BRL" }, "facts": { "readingAge": "9–14 anos", "pageCount": 144, "language": "Português", "dimensions": "15,85 × 1,35 × 23,47 cm", "publicationDate": "23 de setembro de 2026" } },
+        { "id": "paperback-monte-seu-livro", "format": "paperback", "label": "Capa comum — 16 × 23 cm", "purchaseChannel": "store", "buyUrl": "https://loja.guittamonategastudio.com/produtos/saga-em-orf-v-ptbr/", "buyLabel": "Loja oficial Guitta Monatega Studio", "price": { "amount": 99.00, "currency": "BRL" }, "promotion": { "name": "Preço promocional na loja", "originalPrice": { "amount": 120.00, "currency": "BRL" } }, "facts": { "readingAge": "9–14 anos", "pageCount": 134, "language": "Português", "dimensions": "16 × 23 cm", "publicationDate": "23 de setembro de 2026" } }
       ],
       "appId": "kammara-book-saga-em-orf-v-volume-1"
     },
@@ -85,9 +85,9 @@
       "visible": true,
       "onlyLocale": "pt",
       "pageSlug": "saga-digg-volume-2",
-      "cover": "/imgs/books/kammara/saga-orf-v/capa_70x10_2.jpg",
+      "cover": "/imgs/books/kammara/saga-orf-v/capa_saga_digg_ptbr.jpg",
       "title": {
-        "pt": "Saga em Digg"
+        "pt": "Saga Digg"
       },
       "description": { "pt": "O segundo volume da saga de Kammara amplia a jornada para Digg e para novas histórias desse universo em expansão." },
       "contextTitle": { "pt": "Explore o universo Kammara" },
