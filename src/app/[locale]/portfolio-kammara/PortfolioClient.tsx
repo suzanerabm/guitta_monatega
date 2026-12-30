@@ -135,48 +135,6 @@ export function PortfolioClient({
           </Grid>
         </Block>
 
-        <Title name={copy.planetsHeading} category={copy.heading}>{copy.planetsText}</Title>
-        <Block>
-          <Grid templateColumns={{ base: '1fr', xl: '1fr 1fr' }} gap="lg">
-            {planets.map((planet) =>
-              playingId === planet.id ? (
-                <Box
-                  key={planet.id}
-                  alignSelf="center"
-                  borderRadius="homePlanetCompact"
-                  css={{
-                    outline: `2px solid ${palettes[planet.id].colors[0]}`,
-                    outlineOffset: '6px',
-                    boxShadow: `0 20px 60px ${palettes[planet.id].colors[0]}50`,
-                  }}
-                >
-                  <YouTubePlayer
-                    videoId={planet.trailerId}
-                    title={`${planet.name}: trailer`}
-                    poster={planet.image ?? ''}
-                    playLabel={copy.trailerLabel}
-                    startPlaying
-                  />
-                </Box>
-              ) : (
-                <KammaraPlanetCard
-                  key={planet.id}
-                  id={planet.id}
-                  name={planet.name}
-                  summary={planet.summary}
-                  image={planet.image}
-                  category={copy.planetCategory}
-                  crestGlyph={worldCrestGlyph(planet.id)}
-                  color={palettes[planet.id].colors[0]}
-                  darkColor={palettes[planet.id].dark}
-                  actionLabel={copy.trailerLabel}
-                  onSelect={setPlayingId}
-                />
-              ),
-            )}
-          </Grid>
-        </Block>
-
         <Title name={copy.bookHeading} category={copy.heading}>{copy.bookTitle}</Title>
         <Block>
           <Flex
@@ -236,6 +194,48 @@ export function PortfolioClient({
               </Flex>
             </Panel>
           </Flex>
+        </Block>
+
+        <Title name={copy.planetsHeading} category={copy.heading}>{copy.planetsText}</Title>
+        <Block>
+          <Grid templateColumns={{ base: '1fr', xl: '1fr 1fr' }} gap="lg">
+            {planets.map((planet) =>
+              playingId === planet.id ? (
+                <Box
+                  key={planet.id}
+                  alignSelf="center"
+                  borderRadius="homePlanetCompact"
+                  css={{
+                    outline: `2px solid ${palettes[planet.id].colors[0]}`,
+                    outlineOffset: '6px',
+                    boxShadow: `0 20px 60px ${palettes[planet.id].colors[0]}50`,
+                  }}
+                >
+                  <YouTubePlayer
+                    videoId={planet.trailerId}
+                    title={`${planet.name}: trailer`}
+                    poster={planet.image ?? ''}
+                    playLabel={copy.trailerLabel}
+                    startPlaying
+                  />
+                </Box>
+              ) : (
+                <KammaraPlanetCard
+                  key={planet.id}
+                  id={planet.id}
+                  name={planet.name}
+                  summary={planet.summary}
+                  image={planet.image}
+                  category={copy.planetCategory}
+                  crestGlyph={worldCrestGlyph(planet.id)}
+                  color={palettes[planet.id].colors[0]}
+                  darkColor={palettes[planet.id].dark}
+                  actionLabel={copy.trailerLabel}
+                  onSelect={setPlayingId}
+                />
+              ),
+            )}
+          </Grid>
         </Block>
 
         <Title name={copy.appHeading} category={copy.heading}>{copy.appText}</Title>
