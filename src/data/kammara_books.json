@@ -49,7 +49,7 @@
       "homeButtonImage": "/imgs/kammara/orfv/2maelik.png",
       "homeButtonImageAlt": "Maelik",
       "description": {
-        "pt": "E se as invenções da humanidade continuassem evoluindo em outro universo?\n\nBem-vindo ao Kammara — um universo com incontáveis planetas, cada um com seu povo, seu jeito de viver e uma história própria. Nesta primeira saga, embarque por ORF-V, o planeta onde tudo se conecta, e conheça povos que se encontram, se ajudam e se enfrentam quando seus mundos se cruzam.\n\nUma aventura ilustrada sobre coragem, amizade e o que nos torna quem somos — para jovens leitores e para todos que nunca deixaram de imaginar.",
+        "pt": "Todo planeta tem uma fronteira.\nEm ORF-V, ela acabou de ceder.\n\nAlgo atravessou o Vácuo que protege o planeta.\n\nOs Elerüns param no meio dos caminhos. Melodias começam a se repetir. Pelas vilas, uma força desconhecida avança sem revelar de onde veio, ou o que procura.\n\nQuando o chamado alcança LUNN'P1, Erú'Rin e Lúm'Esha partem rumo a ORF-V. Ao lado dos bunniets de TripleC, eles precisarão seguir os sinais deixados pela invasão, encontrar uma passagem oculta e descobrir o que existe do outro lado.\n\nEntre mundos cobertos por água, deserto de válvulas e pontes suspensas sobre um planeta de pedra, uma conexão antiga começa a despertar.\n\nA fronteira cedeu. Agora, os mundos terão de responder.",
         "en": ""
       },
       "contextTitle": { "pt": "Explore o universo Kammara" },
@@ -68,7 +68,7 @@
       "title": {
         "en": "The ORF-V Saga, Volume 1"
       },
-      "description": { "en": "What if humanity’s inventions continued to evolve in another universe?\n\nWelcome to Kammara, a universe of countless planets, each with its own people, way of life, and story. In this first saga, journey through ORF-V, the planet where everything connects, and meet peoples who come together, help one another, and face each other when their worlds cross.\n\nAn illustrated adventure about courage, friendship, and what makes us who we are, for young readers and everyone who never stopped imagining." },
+      "description": { "en": "Every planet has a boundary.\nOn ORF-V, it has just given way.\n\nSomething has crossed the Void that protects the planet.\n\nThe Elerüns stop in the middle of their paths. Melodies begin to repeat. Through the villages, an unknown force advances without revealing where it came from, or what it seeks.\n\nWhen the call reaches LUNN'P1, Erú'Rin and Lúm'Esha set out for ORF-V. Alongside the bunniets of TripleC, they will have to follow the signs left by the invasion, find a hidden passage, and discover what lies on the other side.\n\nAcross worlds covered in water, a desert of valves, and suspended bridges over a planet of stone, an ancient connection begins to awaken.\n\nThe boundary has given way. Now, the worlds must answer." },
       "contextTitle": { "en": "Explore the Kammara universe" },
       "editions": [
         { "id": "paperback-kdp", "format": "paperback", "label": "Paperback — 6 × 9 in", "purchaseChannel": "comingSoon", "facts": { "language": "English", "dimensions": "6 × 9 in (15.24 × 22.86 cm)" } },
