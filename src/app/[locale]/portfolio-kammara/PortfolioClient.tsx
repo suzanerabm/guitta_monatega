@@ -73,7 +73,6 @@ export function PortfolioClient({
   teaserPoster,
   teaserSummary,
   planets,
-  firstPagesUrl,
   amazonUrl,
   appBanner,
   authorRole,
@@ -166,7 +165,7 @@ export function PortfolioClient({
               {copy.bookBlurb.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
               <Flex wrap="wrap" align="center" gap="lg" mt="base">
                 <Link
-                  href={firstPagesUrl}
+                  href={amazonUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   bg={accent}
@@ -178,16 +177,6 @@ export function PortfolioClient({
                   fontSize="lg"
                   textDecoration="none"
                   _hover={{ opacity: 0.88, textDecoration: 'none' }}
-                >
-                  {copy.firstPagesLabel}
-                </Link>
-                <Link
-                  href={amazonUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  color="textOverlayBright"
-                  textDecoration="underline"
-                  textUnderlineOffset="4px"
                 >
                   {copy.amazonLabel}
                 </Link>

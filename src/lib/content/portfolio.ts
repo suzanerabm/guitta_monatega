@@ -56,7 +56,6 @@ const COPY = {
     ],
     bookTitle: 'Kammara: Saga ORF-V, volume 1',
     bookCover: '/docs/kammara-saga-orf-v-capa-ptbr.jpg',
-    firstPagesLabel: 'Ler o capítulo 1',
     amazonLabel: 'Ver na Amazon',
     appHeading: 'Aplicativo',
     appText: 'Kammara no celular, na App Store e no Google Play.',
@@ -94,7 +93,6 @@ const COPY = {
     ],
     bookTitle: 'Kammara: The ORF-V Saga, Volume 1',
     bookCover: '/docs/kammara-saga-orf-v-capa-en.jpg',
-    firstPagesLabel: 'Read chapter 1 (in Portuguese)',
     amazonLabel: 'See it on Amazon',
     appHeading: 'App',
     appText: 'Kammara on your phone, on the App Store and Google Play.',
@@ -130,7 +128,6 @@ export interface PortfolioPage {
   teaserPoster: string;
   teaserSummary: string[];
   planets: PortfolioPlanet[];
-  firstPagesUrl: string;
   amazonUrl: string;
   appBanner: KammaraAppBannerContent;
   authorRole: string;
@@ -157,7 +154,6 @@ export function getPortfolioPage(locale: Locale): PortfolioPage {
         },
       ];
     }),
-    firstPagesUrl: '/docs/kammara-capa-e-capitulo-1.pdf',
     amazonUrl: 'https://a.co/d/0fOqc7NW',
     appBanner: getKammaraAppBanner(locale),
     authorRole: 'World Systems Engineer • Writer • Illustrator',
